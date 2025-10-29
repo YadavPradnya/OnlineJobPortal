@@ -1,0 +1,31 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+  <div class="container-fluid">
+    <!-- Brand / Logo -->
+    <a class="navbar-brand fw-bold text-primary" href="#">Job Portal</a>
+
+    <!-- Toggler button for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav" aria-controls="navbarNav" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-0"> 
+        <li class="nav-item"><a class="nav-link active" href="{% url 'home' %}">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="{% url 'user_latestjob' %}">Job </a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Change Password</a></li>
+        {% comment %} <li class="nav-item"><a class="nav-link active" href="#">View Users</a></li> {% endcomment %}
+        <li class="nav-item"><a class="nav-link active" href="#">Logout</a></li>
+ </ul>
+        <!-- Profile Image & Name -->
+         <ul class="navbar-item list-unstyled" >
+        <li class="nav-item ">
+      <a class="navbar-brand text-success  font-weight-bold" style="font-family:'Monotype Corsiva'; font-size:30px; margin-right:30px; margin-left:10%  "><img src="{{ student.image.url}}" style="width:50px; height:50px; border-radius:10rem; margin-left:10px;"></a><br>
+      <a class="navbar-brand text-dark font-weight-bold text-center" style="font-size:12px; width:100px; margin-left:20px;  ">{{ student.name}}</a>
+     </li>
+      </ul>
+    </div>
+  </div>
+</nav>
